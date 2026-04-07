@@ -1,0 +1,7 @@
+pH,TDS,Turbidity,NH3,H2S,CO,Temp,Industry
+6,1800,300,80,60,15,30,Chemical
+5.8,2000,350,90,70,20,32,Chemical
+7.2,1200,800,20,10,5,26,Textile
+7,1100,750,25,15,8,27,Textile
+6.5,900,200,30,10,60,29,Thermal
+6.8,1000,250,35,12,55,31,Thermal
